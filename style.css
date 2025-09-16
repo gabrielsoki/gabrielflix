@@ -1,0 +1,56 @@
+body{
+    color:rgb(255, 123, 0);
+    background:#011f5f;
+    margin:0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 100px;
+}
+
+header{
+border-bottom: solid 2px rgb(208, 255, 80);
+padding: 20px;
+font-size: 32px;
+color: chocolate;
+}
+
+.chamada-texto {
+background: darkblue;
+padding-bottom: 80px;
+padding-top: 80px;
+display: flex;
+justify-content: center;
+}
+
+.categoria-videos {
+margin-right: 5%;
+display: flex;
+gap: 10px;
+overflow: auto;
+}
+
+h1{
+ font-size: 40px;
+}
+
+.categoria{
+ padding-left: 20px;
+
+ padding-right: 20px;
+margin-top: 50px;
+}
+
+h2{
+font-size: 35px;
+color: blue;
+
+}
+
+.categoria-videos img{
+    opacity: o,5;
+    height: 200px
+}
+
+.categoria-videos img:hover{
+opacity: 1.0;
+border: 3px solid green;;
+}
